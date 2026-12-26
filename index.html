@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -22,27 +23,91 @@ a{color:#0969da;text-decoration:none;transition:color .15s ease}a:hover,a:focus-
 @media(max-width:650px){main{margin:35px auto}.intro{flex-direction:column-reverse;gap:25px}.portrait{width:170px;height:170px}h1{text-align:center}.project{gap:14px}.project-visual{width:100px;height:95px}}
 </style>
 </head>
-<body><main>
+
+<body>
+<main>
+
 <section class="intro">
-<div class="intro-text">
-  <h1>Paul Sanyang</h1>
-  <p>I am a master's graduate with training in probability theory, stochastic modeling, and machine learning. Currently seeking <strong> PhD opportunities </strong> in related research areas.</p>
-  <p>I hold an <strong>MSc in Mathematics-Probability Theory</strong> from <a href="https://www.concordia.ca/" target="_blank" rel="noopener noreferrer">Concordia University</a> and an <strong>Msc in Mathematical Sciences-Machine Learning</strong> through the African Master's in Machine Intelligence (AMMI) program at the <a href="https://aims-senegal.org/african-masters-in-machine-learning/" target="_blank" rel="noopener noreferrer">African Institute for Mathematical Sciences (AIMS)</a>, and a <strong>BSc in Mathematics</strong> from the <a href="https://www.utg.edu.gm/" target="_blank" rel="noopener noreferrer">University of The Gambia</a>.</p>
-  <div class="links"><a href="mailto:paul.sanyang@concordia.ca">Email</a> &nbsp;/&nbsp; <a href="cv_paul_sanyang.pdf" target="_blank" rel="noopener noreferrer">CV</a> &nbsp;/&nbsp; <a href="https://github.com/paulsanyang" target="_blank" rel="noopener noreferrer">GitHub</a></div>
-  </div>
-  <div class="portrait">
-      <img src="profile.png" alt="Profile photo of Paul Sanyang">
+  <div class="intro-text">
+    <h1>Paul Sanyang</h1>
+
+    <p>I am a master's graduate with training in probability theory, stochastic modeling, and machine learning. Currently seeking <strong> PhD opportunities </strong> in related research areas.</p>
+
+    <p>I hold an <strong>MSc in Mathematics-Probability Theory</strong> from <a href="https://www.concordia.ca/" target="_blank" rel="noopener noreferrer">Concordia University</a> and an <strong>Msc in Mathematical Sciences-Machine Learning</strong> through the African Master's in Machine Intelligence (AMMI) program at the <a href="https://aims-senegal.org/african-masters-in-machine-learning/" target="_blank" rel="noopener noreferrer">African Institute for Mathematical Sciences (AIMS)</a>, and a <strong>BSc in Mathematics</strong> from the <a href="https://www.utg.edu.gm/" target="_blank" rel="noopener noreferrer">University of The Gambia</a>.</p>
+
+    <div class="links">
+      <a href="mailto:paul.sanyang@concordia.ca">Email</a>
+      &nbsp;/&nbsp;
+      <a href="cv_paul_sanyang.pdf" target="_blank" rel="noopener noreferrer">CV</a>
+      &nbsp;/&nbsp;
+      <a href="https://github.com/paulsanyang" target="_blank" rel="noopener noreferrer">GitHub</a>
     </div>
+  </div>
+
+  <div class="portrait">
+    <img src="profile.png" alt="Profile photo of Paul Sanyang">
+  </div>
 </section>
+
+<!-- Research Interests -->
+
 <h2>Research Interests</h2>
+
 <p>My research interests include but not limited to:</p>
+
 <p>Graph Neural Networks &bull; Probability Theory and Stochastic Processes &bull; Reinforcement learning &bull; Natural Language Processing </p>
+
 <p>I am also interested in applications of machine learning to healthcare and education.</p>
+
+
+<!-- Selected Research and Projects -->
+
 <h2>Selected Research &amp; Projects</h2>
+
+
+<!-- Project 1: BraTS-Africa -->
+
+<div class="project">
+  <div class="project-visual">
+    <img src="BraTs.png" alt="BraTS-Africa brain tumour segmentation">
+  </div>
+
+  <div>
+    <h3>
+      <a href="https://github.com/paulsanyang/BraTS-Africa"
+         target="_blank" rel="noopener noreferrer">
+        Quality-Aware Deep Learning for Brain Tumour Segmentation: BraTS-Africa
+      </a>
+    </h3>
+
+    <p>
+      <em>Independent research project — Medical Imaging and Deep Learning</em>
+    </p>
+
+    <p>
+      Investigating quality-aware learning and transfer learning
+      for brain tumour segmentation using multi-modal MRI data,
+      with a focus on domain adaptation and model generalization
+      to African patient populations.
+    </p>
+
+    <p class="project-links">
+      <a href="https://github.com/paulsanyang/BraTS-Africa/blob/main/brain_tumour_segmentation_paul_sanyang.ipynb"
+         target="_blank" rel="noopener noreferrer">
+        GitHub repository
+      </a>
+    </p>
+  </div>
+</div>
+
+
+<!-- Project 2: Graph Neural Networks -->
+
 <div class="project">
   <div class="project-visual">
     <img src="gcn2.png">
   </div>
+
   <div>
     <h3>
       <a href="https://github.com/paulsanyang/masters-thesis-gnn-hiv-prediction"
@@ -83,21 +148,189 @@ a{color:#0969da;text-decoration:none;transition:color .15s ease}a:hover,a:focus-
       </a>
     </p>
   </div>
-  
 </div>
-<div class="project"><div class="project-visual"><img src="actin_poly.png"></div><div><h3>Spatial Stochastic Modeling of Actin Polymerization</h3><p><em>MSc thesis, <a href="https://www.concordia.ca/" target="_blank" rel="noopener noreferrer">Concordia University</a></em></p><p>Spatial stochastic simulations incorporating Brownian diffusion and local interactions, with deterministic approximations and comparisons of polymerization dynamics.</p><p class="project-links">Research summary and figures forthcoming.</p></div></div>
-<div class="project"><div class="project-visual"><img src="transfonsformer.png"></div><div><h3>
-  <a href="https://github.com/paulsanyang/transformer-sequence-modeling"
-     target="_blank" rel="noopener noreferrer">
-    Mathematical Foundations and Applications of Transformer Models:
-    Enhancing Sequence Learning Beyond RNN and LSTM Architectures
-  </a>
-</h3><p><em>Machine learning and sequence modeling project</em></p><p>Exploration of the mathematical foundations of Transformer architectures and their application to sequence learning, with attention to how attention-based approaches differ from recurrent models.</p><p class="project-links"><a href="Transformer_Project_Portfolio.pdf" target="_blank" rel="noopener noreferrer">Project report (PDF)</a> &nbsp;·&nbsp; <a href="https://github.com/paulsanyang/transformer-sequence-modeling" target="_blank" rel="noopener noreferrer">GitHub repository </a></p></div></div>
-<div class="project"><div class="project-visual"><img src="cargo_lock_2.png"></div><div><h3><a href="https://github.com/paulsanyang/cargo-lock-detection-yolov5" target="_blank" rel="noopener noreferrer">Aircraft Cargo-Lock Detection with YOLOv5</a></h3><p><em><strong>Fifteenth Montreal Industrial Problem Solving Workshop</strong>, <a href="https://www.crmath.ca/en/2023/11/29/hec-becomes-academic-partner-of-the-crm/" target="_blank" rel="noopener noreferrer">Centre de recherches mathématiques (CRM)</a>, Montréal, Canada</em></p><p>Fine-tuned YOLOv5 for aircraft cargo-lock detection, evaluated predictions, investigated false positives, and explored model interpretation using Grad-CAM.</p><p class="project-links"><a href="https://github.com/paulsanyang/cargo-lock-detection-yolov5" target="_blank" rel="noopener noreferrer">GitHub repository</a></p></div></div>
+
+
+<!-- Project 3: Actin Polymerization -->
+
+<div class="project">
+  <div class="project-visual">
+    <img src="actin_poly.png">
+  </div>
+
+  <div>
+    <h3>Spatial Stochastic Modeling of Actin Polymerization</h3>
+
+    <p>
+      <em>MSc thesis,
+        <a href="https://www.concordia.ca/"
+           target="_blank" rel="noopener noreferrer">
+          Concordia University
+        </a>
+      </em>
+    </p>
+
+    <p>
+      Spatial stochastic simulations incorporating Brownian diffusion
+      and local interactions, with deterministic approximations and
+      comparisons of polymerization dynamics.
+    </p>
+
+    <p class="project-links">
+      Research summary and figures forthcoming.
+    </p>
+  </div>
+</div>
+
+
+<!-- Project 4: Transformer Models -->
+
+<div class="project">
+  <div class="project-visual">
+    <img src="transfonsformer.png">
+  </div>
+
+  <div>
+    <h3>
+      <a href="https://github.com/paulsanyang/transformer-sequence-modeling"
+         target="_blank" rel="noopener noreferrer">
+        Mathematical Foundations and Applications of Transformer Models:
+        Enhancing Sequence Learning Beyond RNN and LSTM Architectures
+      </a>
+    </h3>
+
+    <p>
+      <em>Machine learning and sequence modeling project</em>
+    </p>
+
+    <p>
+      Exploration of the mathematical foundations of Transformer
+      architectures and their application to sequence learning,
+      with attention to how attention-based approaches differ
+      from recurrent models.
+    </p>
+
+    <p class="project-links">
+      <a href="Transformer_Project_Portfolio.pdf"
+         target="_blank" rel="noopener noreferrer">
+        Project report (PDF)
+      </a>
+      &nbsp;·&nbsp;
+      <a href="https://github.com/paulsanyang/transformer-sequence-modeling"
+         target="_blank" rel="noopener noreferrer">
+        GitHub repository
+      </a>
+    </p>
+  </div>
+</div>
+
+
+<!-- Project 5: Aircraft Cargo-Lock Detection -->
+
+<div class="project">
+  <div class="project-visual">
+    <img src="cargo_lock_2.png">
+  </div>
+
+  <div>
+    <h3>
+      <a href="https://github.com/paulsanyang/cargo-lock-detection-yolov5"
+         target="_blank" rel="noopener noreferrer">
+        Aircraft Cargo-Lock Detection with YOLOv5
+      </a>
+    </h3>
+
+    <p>
+      <em>
+        <strong>Fifteenth Montreal Industrial Problem Solving Workshop</strong>,
+        <a href="https://www.crmath.ca/en/2023/11/29/hec-becomes-academic-partner-of-the-crm/"
+           target="_blank" rel="noopener noreferrer">
+          Centre de recherches mathématiques (CRM)
+        </a>, Montréal, Canada
+      </em>
+    </p>
+
+    <p>
+      Fine-tuned YOLOv5 for aircraft cargo-lock detection,
+      evaluated predictions, investigated false positives,
+      and explored model interpretation using Grad-CAM.
+    </p>
+
+    <p class="project-links">
+      <a href="https://github.com/paulsanyang/cargo-lock-detection-yolov5"
+         target="_blank" rel="noopener noreferrer">
+        GitHub repository
+      </a>
+    </p>
+  </div>
+</div>
+
+
+<!-- Teaching Experience -->
+
 <h2>Selected Teaching Experience</h2>
-<div class="teaching-group"><h3>Course Instructor</h3><p><a href="https://www.concordia.ca/" target="_blank" rel="noopener noreferrer">Concordia University</a> · 2024</p><ul><li><strong>MATH 203 — Differential &amp; Integral Calculus:</strong> Taught undergraduate students.</li></ul></div>
-<div class="teaching-group"><h3>Teaching Assistant</h3><p><a href="https://www.concordia.ca/" target="_blank" rel="noopener noreferrer">Concordia University</a> · 2024–2026</p><ul><li><strong>MAST 232 — Mathematics with Computer Algebra</strong></li><li><strong>MATH 203 — Differential &amp; Integral Calculus</strong></li><li><strong>MATH 209 — Fundamental Mathematics II</strong></li><li><strong>MAST 387 — Data Science Lab</strong></li></ul></div>
-<div class="teaching-group"><h3>Statistics Lab Tutor</h3><p><a href="https://www.concordia.ca/artsci/psychology.html" target="_blank" rel="noopener noreferrer">Concordia University</a>, Department of Psychology · 2025–2026</p><ul><li><strong>PSYC 315 — Statistical Analysis I:</strong> Tutored students in statistical analysis.</li></ul></div>
+
+<div class="teaching-group">
+  <h3>Course Instructor</h3>
+
+  <p>
+    <a href="https://www.concordia.ca/"
+       target="_blank" rel="noopener noreferrer">
+      Concordia University
+    </a> · 2024
+  </p>
+
+  <ul>
+    <li>
+      <strong>MATH 203 — Differential &amp; Integral Calculus:</strong>
+      Taught undergraduate students.
+    </li>
+  </ul>
+</div>
+
+
+<div class="teaching-group">
+  <h3>Teaching Assistant</h3>
+
+  <p>
+    <a href="https://www.concordia.ca/"
+       target="_blank" rel="noopener noreferrer">
+      Concordia University
+    </a> · 2024–2026
+  </p>
+
+  <ul>
+    <li><strong>MAST 232 — Mathematics with Computer Algebra</strong></li>
+    <li><strong>MATH 203 — Differential &amp; Integral Calculus</strong></li>
+    <li><strong>MATH 209 — Fundamental Mathematics II</strong></li>
+    <li><strong>MAST 387 — Data Science Lab</strong></li>
+  </ul>
+</div>
+
+
+<div class="teaching-group">
+  <h3>Statistics Lab Tutor</h3>
+
+  <p>
+    <a href="https://www.concordia.ca/artsci/psychology.html"
+       target="_blank" rel="noopener noreferrer">
+      Concordia University
+    </a>, Department of Psychology · 2025–2026
+  </p>
+
+  <ul>
+    <li>
+      <strong>PSYC 315 — Statistical Analysis I:</strong>
+      Tutored students in statistical analysis.
+    </li>
+  </ul>
+</div>
+
+
+<!-- Footer -->
+
 <p class="footer">© 2026 Paul Sanyang · Built with GitHub Pages</p>
-</main></body>
+
+</main>
+</body>
 </html>
